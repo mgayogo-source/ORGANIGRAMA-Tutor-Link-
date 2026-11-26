@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Proceso del servicio TutorLink</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="contenedor">
+    <header class="cabecera">
+      <p class="etiqueta">Producción y operaciones</p>
+      <h1>Proceso del servicio de TutorLink</h1>
+      <p class="intro">Pulsa sobre una etapa para ver qué ocurre, qué recursos necesita y cuánto tarda.</p>
+    </header>
+
+    <!-- El diagrama se genera desde script.js -->
+    <ol class="diagrama" id="diagrama" aria-label="Etapas del proceso"></ol>
+
+    <!-- Ficha de la etapa seleccionada -->
+    <section class="ficha" id="ficha" aria-live="polite"></section>
+
+    <p class="nota">Los tiempos son estimaciones que se comprobarán durante el piloto.</p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
